@@ -197,9 +197,11 @@ While that full corpus run through V3 seemed promising, checking back on it afte
 
 [Full V3 results by epoch](data/experiments/full_cnn_v3/run_kwwzf1n2/metrics.csv)
 
-### 29. The queen blunder
+### 29. Tragedy(and an insight)
 
-Playing against this model revealed that V3 cannot recognize piece attacks and deeper theory, which is expected. V3 hung a queen on move 10. This reveals a major limitation in how neural networks can only see, recognize, and not grasp them. 
+Playing against V3 316Million(the long anticipated "superior" version to V3 5Million) immediately killed all excitement on move 10: it hung its queen. This is expected given the design, but I didn't expect a queen hang so early. The model only sees piece placement, has no attack or hanging-piece features, and does no search. It is trained to imitate elite moves, not to avoid losing material, so nothing in training penalizes a blunder as long as the move resembles what players do.
+
+It's like a child who copies how people eat with a fork and spoon without knowing why those utensils work (a hand is just as plausible a utensil to them). The model reproduces the surface pattern of strong play without the reasons behind it.
 
 [Full V3 game (PGN)](data/human%20testing/human_vs_cnn_full_v3_001.pgn) · [Position after 10. Ba3 (FEN)](data/human%20testing/positions/full_v3_001_after_10_Ba3.fen)
 
@@ -231,6 +233,7 @@ Should I revisit this project in the future, I would like to investigate the fol
 - Developing a learned position evaluation through a value head.
 - Investigating reinforcement learning through self-play.
 - Measuring competitive playing strength and tactical accuracy.
+- Adding in some sort of visual replacement for the current playing board because the current CLI approach may be difficult to use for someone less chess inclined(for example, one may need to look up how to type in "Pawn e4" to the console).
 
 ### 35. Closing thoughts
 
@@ -305,4 +308,4 @@ I set out to see how well a neural network could play chess by learning from hum
 
 ### Development Assistance with Artificial Intelligence
 
-I used OpenAI Codex to help implement and debug the training pipeline, explore network architectures, benchmark performance and document the experiments.
+I used OpenAI Codex and Github Copilot to help implement and debug the training pipeline, explore network architectures, benchmark performance and document the experiments.
