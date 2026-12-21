@@ -1,0 +1,22 @@
+# Local experiment comparison scripts
+/compare_*.py
+/debug.py
+
+# Raw training games and reproducible position caches
+/data/train/*.pgn
+*.npz
+*.npz.parts/
+*.tmp
+
+# Intermediate weights and optimizer state. Keep best_model.pt and metrics.
+last_checkpoint.pt
+training_state.pt
+
+# Local watchdog control file
+stop-watchdog
+
+# Python environments and generated files
+/.venv/
+__pycache__/
+*.py[cod]
+/.mypy_cache/

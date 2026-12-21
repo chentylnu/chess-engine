@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#202124}.axis{stroke:#444}.grid{stroke:#d9dce1}.small{font-size:13px}.label{font-size:16px}.title{font-size:23px;font-weight:600}.sub{font-size:14px;fill:#555}</style>
+<text x="500" y="34" text-anchor="middle" class="title">5M-position CNN validation curve</text>
+<text x="500" y="59" text-anchor="middle" class="sub">Side-to-move + piece-aware moves; seed 42; weight decay .05; validation: Dec 2014</text>
+<text x="100" y="88" class="label">Validation top-1 accuracy</text>
+<line x1="100" y1="290.0" x2="950" y2="290.0" class="grid"/>
+<text x="88" y="294.0" text-anchor="end" class="small">35%</text>
+<line x1="100" y1="259.2" x2="950" y2="259.2" class="grid"/>
+<text x="88" y="263.2" text-anchor="end" class="small">36%</text>
+<line x1="100" y1="228.3" x2="950" y2="228.3" class="grid"/>
+<text x="88" y="232.3" text-anchor="end" class="small">37%</text>
+<line x1="100" y1="197.5" x2="950" y2="197.5" class="grid"/>
+<text x="88" y="201.5" text-anchor="end" class="small">38%</text>
+<line x1="100" y1="166.7" x2="950" y2="166.7" class="grid"/>
+<text x="88" y="170.7" text-anchor="end" class="small">39%</text>
+<line x1="100" y1="135.8" x2="950" y2="135.8" class="grid"/>
+<text x="88" y="139.8" text-anchor="end" class="small">40%</text>
+<line x1="100" y1="105.0" x2="950" y2="105.0" class="grid"/>
+<text x="88" y="109.0" text-anchor="end" class="small">41%</text>
+<line x1="100" y1="105" x2="100" y2="290" class="axis"/>
+<line x1="100" y1="290" x2="950" y2="290" class="axis"/>
+<line x1="100.0" y1="105" x2="100.0" y2="290" class="grid"/>
+<text x="100.0" y="310" text-anchor="middle" class="small">1</text>
+<line x1="153.1" y1="105" x2="153.1" y2="290" class="grid"/>
+<text x="153.1" y="310" text-anchor="middle" class="small">2</text>
+<line x1="206.2" y1="105" x2="206.2" y2="290" class="grid"/>
+<text x="206.2" y="310" text-anchor="middle" class="small">3</text>
+<line x1="259.4" y1="105" x2="259.4" y2="290" class="grid"/>
+<text x="259.4" y="310" text-anchor="middle" class="small">4</text>
+<line x1="312.5" y1="105" x2="312.5" y2="290" class="grid"/>
+<text x="312.5" y="310" text-anchor="middle" class="small">5</text>
+<line x1="365.6" y1="105" x2="365.6" y2="290" class="grid"/>
+<text x="365.6" y="310" text-anchor="middle" class="small">6</text>
+<line x1="418.8" y1="105" x2="418.8" y2="290" class="grid"/>
+<text x="418.8" y="310" text-anchor="middle" class="small">7</text>
+<line x1="471.9" y1="105" x2="471.9" y2="290" class="grid"/>
+<text x="471.9" y="310" text-anchor="middle" class="small">8</text>
+<line x1="525.0" y1="105" x2="525.0" y2="290" class="grid"/>
+<text x="525.0" y="310" text-anchor="middle" class="small">9</text>
+<line x1="578.1" y1="105" x2="578.1" y2="290" class="grid"/>
+<text x="578.1" y="310" text-anchor="middle" class="small">10</text>
+<line x1="631.2" y1="105" x2="631.2" y2="290" class="grid"/>
+<text x="631.2" y="310" text-anchor="middle" class="small">11</text>
+<line x1="684.4" y1="105" x2="684.4" y2="290" class="grid"/>
+<text x="684.4" y="310" text-anchor="middle" class="small">12</text>
+<line x1="737.5" y1="105" x2="737.5" y2="290" class="grid"/>
+<text x="737.5" y="310" text-anchor="middle" class="small">13</text>
+<line x1="790.6" y1="105" x2="790.6" y2="290" class="grid"/>
+<text x="790.6" y="310" text-anchor="middle" class="small">14</text>
+<line x1="843.8" y1="105" x2="843.8" y2="290" class="grid"/>
+<text x="843.8" y="310" text-anchor="middle" class="small">15</text>
+<line x1="896.9" y1="105" x2="896.9" y2="290" class="grid"/>
+<text x="896.9" y="310" text-anchor="middle" class="small">16</text>
+<line x1="950.0" y1="105" x2="950.0" y2="290" class="grid"/>
+<text x="950.0" y="310" text-anchor="middle" class="small">17</text>
+<text x="525.0" y="332" text-anchor="middle" class="small">Epoch</text>
+<polyline points="100.0,255.4 153.1,205.0 206.2,197.7 259.4,179.9 312.5,170.9 365.6,167.4 418.8,162.1 471.9,169.7 525.0,146.7 578.1,142.1 631.2,146.5 684.4,141.0 737.5,147.1 790.6,135.8 843.8,137.2 896.9,141.8 950.0,145.2" fill="none" stroke="#2878b5" stroke-width="2.5"/>
+<circle cx="790.6" cy="135.8" r="5" fill="#2a9d65"/>
+<text x="798.6" y="127.8" class="small">best 40.00% (epoch 14)</text>
+<text x="100" y="368" class="label">Validation cross-entropy loss</text>
+<line x1="100" y1="548.5" x2="950" y2="548.5" class="grid"/>
+<text x="88" y="552.5" text-anchor="end" class="small">1.95</text>
+<line x1="100" y1="515.8" x2="950" y2="515.8" class="grid"/>
+<text x="88" y="519.8" text-anchor="end" class="small">2.00</text>
+<line x1="100" y1="483.1" x2="950" y2="483.1" class="grid"/>
+<text x="88" y="487.1" text-anchor="end" class="small">2.05</text>
+<line x1="100" y1="450.4" x2="950" y2="450.4" class="grid"/>
+<text x="88" y="454.4" text-anchor="end" class="small">2.10</text>
+<line x1="100" y1="417.7" x2="950" y2="417.7" class="grid"/>
+<text x="88" y="421.7" text-anchor="end" class="small">2.15</text>
+<line x1="100" y1="385.0" x2="950" y2="385.0" class="grid"/>
+<text x="88" y="389.0" text-anchor="end" class="small">2.20</text>
+<line x1="100" y1="385" x2="100" y2="555" class="axis"/>
+<line x1="100" y1="555" x2="950" y2="555" class="axis"/>
+<line x1="100.0" y1="385" x2="100.0" y2="555" class="grid"/>
+<text x="100.0" y="575" text-anchor="middle" class="small">1</text>
+<line x1="153.1" y1="385" x2="153.1" y2="555" class="grid"/>
+<text x="153.1" y="575" text-anchor="middle" class="small">2</text>
+<line x1="206.2" y1="385" x2="206.2" y2="555" class="grid"/>
+<text x="206.2" y="575" text-anchor="middle" class="small">3</text>
+<line x1="259.4" y1="385" x2="259.4" y2="555" class="grid"/>
+<text x="259.4" y="575" text-anchor="middle" class="small">4</text>
+<line x1="312.5" y1="385" x2="312.5" y2="555" class="grid"/>
+<text x="312.5" y="575" text-anchor="middle" class="small">5</text>
+<line x1="365.6" y1="385" x2="365.6" y2="555" class="grid"/>
+<text x="365.6" y="575" text-anchor="middle" class="small">6</text>
+<line x1="418.8" y1="385" x2="418.8" y2="555" class="grid"/>
+<text x="418.8" y="575" text-anchor="middle" class="small">7</text>
+<line x1="471.9" y1="385" x2="471.9" y2="555" class="grid"/>
+<text x="471.9" y="575" text-anchor="middle" class="small">8</text>
+<line x1="525.0" y1="385" x2="525.0" y2="555" class="grid"/>
+<text x="525.0" y="575" text-anchor="middle" class="small">9</text>
+<line x1="578.1" y1="385" x2="578.1" y2="555" class="grid"/>
+<text x="578.1" y="575" text-anchor="middle" class="small">10</text>
+<line x1="631.2" y1="385" x2="631.2" y2="555" class="grid"/>
+<text x="631.2" y="575" text-anchor="middle" class="small">11</text>
+<line x1="684.4" y1="385" x2="684.4" y2="555" class="grid"/>
+<text x="684.4" y="575" text-anchor="middle" class="small">12</text>
+<line x1="737.5" y1="385" x2="737.5" y2="555" class="grid"/>
+<text x="737.5" y="575" text-anchor="middle" class="small">13</text>
+<line x1="790.6" y1="385" x2="790.6" y2="555" class="grid"/>
+<text x="790.6" y="575" text-anchor="middle" class="small">14</text>
+<line x1="843.8" y1="385" x2="843.8" y2="555" class="grid"/>
+<text x="843.8" y="575" text-anchor="middle" class="small">15</text>
+<line x1="896.9" y1="385" x2="896.9" y2="555" class="grid"/>
+<text x="896.9" y="575" text-anchor="middle" class="small">16</text>
+<line x1="950.0" y1="385" x2="950.0" y2="555" class="grid"/>
+<text x="950.0" y="575" text-anchor="middle" class="small">17</text>
+<text x="525.0" y="597" text-anchor="middle" class="small">Epoch</text>
+<polyline points="100.0,401.5 153.1,456.1 206.2,475.5 259.4,492.0 312.5,498.1 365.6,504.9 418.8,506.4 471.9,510.9 525.0,520.0 578.1,523.2 631.2,525.9 684.4,524.0 737.5,523.6 790.6,527.4 843.8,528.9 896.9,531.1 950.0,534.7" fill="none" stroke="#2878b5" stroke-width="2.5"/>
+</svg>

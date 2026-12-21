@@ -1,0 +1,11 @@
+[Event "Human testing"]
+[Site "Local"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Human"]
+[Black "CNN Full V3"]
+[Result "1-0"]
+[Checkpoint "run_kwwzf1n2/best_model.pt"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Qe7 7. Qe2 Nd5 8. c4 Ba6 9. b3 g6 10. Ba3 Bg7 11. Bxe7 Nxe7 12. g3 O-O 13. Bg2 Nf5 14. O-O Rfe8 15. Qd2 Bxe5 16. Qxd7 Bxa1 17. Qxc7 Bd4 18. Qxc6 Rac8 19. Qxa6 Re2 20. Qxc8+ Kg7 21. Qd7 Rxa2 22. Be4 Rb2 23. Bf3 Rxb3 24. Be4 Rxb1 25. Rxb1 Nd6 26. Qxd6 Bf6 27. Rb7 a5 28. Qd7 a4 29. Qxf7+ Kh6 30. Qxh7+ Kg5 31. Rb5+ Kg4 32. Qxg6+ Kh3 33. Qh5+ Bh4 34. Qxh4# 1-0
+

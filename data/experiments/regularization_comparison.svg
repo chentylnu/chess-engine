@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="770" viewBox="0 0 1040 770">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#202124}.axis{stroke:#444}.grid{stroke:#d9dce1}.small{font-size:13px}.label{font-size:16px}.title{font-size:23px;font-weight:600}.sub{font-size:14px;fill:#555}</style>
+<text x="520" y="35" text-anchor="middle" class="title">1M-cache regularization comparison</text>
+<text x="520" y="59" text-anchor="middle" class="sub">Same seed (42), batch 1,024, learning rate .002, validation: Dec 2014, patience 3</text>
+<line x1="105" y1="88" x2="129" y2="88" stroke="#2878b5" stroke-width="3"/>
+<text x="136" y="93" class="small">Baseline (wd=.01, drop=0)</text>
+<line x1="335" y1="88" x2="359" y2="88" stroke="#2a9d65" stroke-width="3"/>
+<text x="366" y="93" class="small">Weight decay .05</text>
+<line x1="565" y1="88" x2="589" y2="88" stroke="#d1495b" stroke-width="3"/>
+<text x="596" y="93" class="small">Dropout .10</text>
+<line x1="795" y1="88" x2="819" y2="88" stroke="#8a5fbf" stroke-width="3"/>
+<text x="826" y="93" class="small">Dropout .20</text>
+<text x="105" y="110" class="label">Validation top-1 accuracy</text>
+<line x1="105" y1="330.0" x2="990" y2="330.0" class="grid"/>
+<text x="93" y="334.0" text-anchor="end" class="small">24%</text>
+<line x1="105" y1="280.0" x2="990" y2="280.0" class="grid"/>
+<text x="93" y="284.0" text-anchor="end" class="small">26%</text>
+<line x1="105" y1="230.0" x2="990" y2="230.0" class="grid"/>
+<text x="93" y="234.0" text-anchor="end" class="small">28%</text>
+<line x1="105" y1="180.0" x2="990" y2="180.0" class="grid"/>
+<text x="93" y="184.0" text-anchor="end" class="small">30%</text>
+<line x1="105" y1="130.0" x2="990" y2="130.0" class="grid"/>
+<text x="93" y="134.0" text-anchor="end" class="small">32%</text>
+<line x1="105" y1="130" x2="105" y2="330" class="axis"/>
+<line x1="105" y1="330" x2="990" y2="330" class="axis"/>
+<line x1="105.0" y1="130" x2="105.0" y2="330" class="grid"/>
+<text x="105.0" y="350" text-anchor="middle" class="small">1</text>
+<line x1="273.6" y1="130" x2="273.6" y2="330" class="grid"/>
+<text x="273.6" y="350" text-anchor="middle" class="small">5</text>
+<line x1="484.3" y1="130" x2="484.3" y2="330" class="grid"/>
+<text x="484.3" y="350" text-anchor="middle" class="small">10</text>
+<line x1="695.0" y1="130" x2="695.0" y2="330" class="grid"/>
+<text x="695.0" y="350" text-anchor="middle" class="small">15</text>
+<line x1="905.7" y1="130" x2="905.7" y2="330" class="grid"/>
+<text x="905.7" y="350" text-anchor="middle" class="small">20</text>
+<line x1="990.0" y1="130" x2="990.0" y2="330" class="grid"/>
+<text x="990.0" y="350" text-anchor="middle" class="small">22</text>
+<text x="547.5" y="373" text-anchor="middle" class="small">Epoch</text>
+<polyline points="105.0,275.5 147.1,236.1 189.3,224.1 231.4,210.2 273.6,205.3 315.7,197.2 357.9,199.2 400.0,194.4 442.1,201.3 484.3,189.2 526.4,190.1 568.6,173.5 610.7,182.9 652.9,169.1 695.0,184.4 737.1,178.3 779.3,180.2" fill="none" stroke="#2878b5" stroke-width="2.5"/>
+<circle cx="652.9" cy="169.1" r="4.5" fill="#2878b5"/>
+<text x="659.9" y="162.1" class="small">30.43%</text>
+<polyline points="105.0,273.5 147.1,229.5 189.3,216.5 231.4,186.5 273.6,187.0 315.7,183.5 357.9,175.1 400.0,171.2 442.1,181.0 484.3,170.4 526.4,171.9 568.6,156.5 610.7,159.9 652.9,154.7 695.0,165.8 737.1,154.7 779.3,157.3" fill="none" stroke="#2a9d65" stroke-width="2.5"/>
+<circle cx="652.9" cy="154.7" r="4.5" fill="#2a9d65"/>
+<text x="659.9" y="147.7" class="small">31.01%</text>
+<polyline points="105.0,297.2 147.1,262.8 189.3,239.6 231.4,226.7 273.6,213.2 315.7,208.7 357.9,212.9 400.0,197.9 442.1,202.9 484.3,203.7 526.4,192.7 568.6,187.1 610.7,190.2 652.9,189.7 695.0,186.5 737.1,185.5 779.3,181.9 821.4,195.7 863.6,179.7 905.7,184.9 947.9,186.3 990.0,182.9" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<circle cx="863.6" cy="179.7" r="4.5" fill="#d1495b"/>
+<text x="870.6" y="172.7" class="small">30.01%</text>
+<polyline points="105.0,316.8 147.1,274.9 189.3,253.4 231.4,245.7 273.6,224.6 315.7,224.1 357.9,223.6 400.0,218.6 442.1,222.5 484.3,219.7 526.4,218.8" fill="none" stroke="#8a5fbf" stroke-width="2.5"/>
+<circle cx="400.0" cy="218.6" r="4.5" fill="#8a5fbf"/>
+<text x="407.0" y="211.6" class="small">28.46%</text>
+<text x="105" y="435" class="label">Validation cross-entropy loss</text>
+<line x1="105" y1="655.0" x2="990" y2="655.0" class="grid"/>
+<text x="93" y="659.0" text-anchor="end" class="small">2.3</text>
+<line x1="105" y1="605.0" x2="990" y2="605.0" class="grid"/>
+<text x="93" y="609.0" text-anchor="end" class="small">2.4</text>
+<line x1="105" y1="555.0" x2="990" y2="555.0" class="grid"/>
+<text x="93" y="559.0" text-anchor="end" class="small">2.5</text>
+<line x1="105" y1="505.0" x2="990" y2="505.0" class="grid"/>
+<text x="93" y="509.0" text-anchor="end" class="small">2.6</text>
+<line x1="105" y1="455.0" x2="990" y2="455.0" class="grid"/>
+<text x="93" y="459.0" text-anchor="end" class="small">2.7</text>
+<line x1="105" y1="455" x2="105" y2="655" class="axis"/>
+<line x1="105" y1="655" x2="990" y2="655" class="axis"/>
+<line x1="105.0" y1="455" x2="105.0" y2="655" class="grid"/>
+<text x="105.0" y="675" text-anchor="middle" class="small">1</text>
+<line x1="273.6" y1="455" x2="273.6" y2="655" class="grid"/>
+<text x="273.6" y="675" text-anchor="middle" class="small">5</text>
+<line x1="484.3" y1="455" x2="484.3" y2="655" class="grid"/>
+<text x="484.3" y="675" text-anchor="middle" class="small">10</text>
+<line x1="695.0" y1="455" x2="695.0" y2="655" class="grid"/>
+<text x="695.0" y="675" text-anchor="middle" class="small">15</text>
+<line x1="905.7" y1="455" x2="905.7" y2="655" class="grid"/>
+<text x="905.7" y="675" text-anchor="middle" class="small">20</text>
+<line x1="990.0" y1="455" x2="990.0" y2="655" class="grid"/>
+<text x="990.0" y="675" text-anchor="middle" class="small">22</text>
+<text x="547.5" y="698" text-anchor="middle" class="small">Epoch</text>
+<polyline points="105.0,512.2 147.1,543.0 189.3,560.6 231.4,565.6 273.6,566.8 315.7,569.2 357.9,566.5 400.0,576.6 442.1,572.6 484.3,576.8 526.4,578.7 568.6,583.0 610.7,581.4 652.9,581.9 695.0,579.1 737.1,578.1 779.3,577.3" fill="none" stroke="#2878b5" stroke-width="2.5"/>
+<polyline points="105.0,514.0 147.1,549.9 189.3,568.5 231.4,581.3 273.6,584.9 315.7,590.0 357.9,589.4 400.0,599.5 442.1,595.2 484.3,604.2 526.4,604.9 568.6,608.5 610.7,608.2 652.9,611.1 695.0,610.7 737.1,610.3 779.3,607.5" fill="none" stroke="#2a9d65" stroke-width="2.5"/>
+<polyline points="105.0,493.4 147.1,523.9 189.3,543.4 231.4,555.5 273.6,562.8 315.7,569.6 357.9,565.8 400.0,576.9 442.1,572.7 484.3,577.5 526.4,581.6 568.6,584.1 610.7,584.0 652.9,583.2 695.0,584.1 737.1,584.5 779.3,586.7 821.4,584.3 863.6,588.4 905.7,587.2 947.9,588.8 990.0,590.4" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<polyline points="105.0,472.1 147.1,504.2 189.3,527.6 231.4,540.4 273.6,549.8 315.7,555.1 357.9,554.4 400.0,563.5 442.1,561.9 484.3,562.9 526.4,565.1" fill="none" stroke="#8a5fbf" stroke-width="2.5"/>
+</svg>

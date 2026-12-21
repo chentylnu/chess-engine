@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#202124}.axis{stroke:#444;stroke-width:1}.grid{stroke:#d9dce1;stroke-width:1}.small{font-size:13px}.label{font-size:15px}.title{font-size:23px;font-weight:600}.subtitle{font-size:14px;fill:#555}</style>
+<text x="500" y="34" text-anchor="middle" class="title">Chess model validation curve</text>
+<text x="500" y="58" text-anchor="middle" class="subtitle">Train: Jul?Nov 2014 (91,963 positions) ? Validation: Dec 2014 (43,878 positions) ? seed 42 ? batch 1,024</text>
+<text x="100" y="88" class="label">Cross-entropy loss</text>
+<line x1="100" y1="360.0" x2="940" y2="360.0" class="grid"/>
+<text x="88" y="364.0" text-anchor="end" class="small">0</text>
+<line x1="100" y1="310.0" x2="940" y2="310.0" class="grid"/>
+<text x="88" y="314.0" text-anchor="end" class="small">2</text>
+<line x1="100" y1="260.0" x2="940" y2="260.0" class="grid"/>
+<text x="88" y="264.0" text-anchor="end" class="small">4</text>
+<line x1="100" y1="210.0" x2="940" y2="210.0" class="grid"/>
+<text x="88" y="214.0" text-anchor="end" class="small">6</text>
+<line x1="100" y1="160.0" x2="940" y2="160.0" class="grid"/>
+<text x="88" y="164.0" text-anchor="end" class="small">8</text>
+<line x1="100" y1="110.0" x2="940" y2="110.0" class="grid"/>
+<text x="88" y="114.0" text-anchor="end" class="small">10</text>
+<line x1="100.0" y1="110" x2="100.0" y2="360" class="grid"/>
+<text x="100.0" y="380" text-anchor="middle" class="small">1</text>
+<line x1="254.3" y1="110" x2="254.3" y2="360" class="grid"/>
+<text x="254.3" y="380" text-anchor="middle" class="small">10</text>
+<line x1="425.7" y1="110" x2="425.7" y2="360" class="grid"/>
+<text x="425.7" y="380" text-anchor="middle" class="small">20</text>
+<line x1="597.1" y1="110" x2="597.1" y2="360" class="grid"/>
+<text x="597.1" y="380" text-anchor="middle" class="small">30</text>
+<line x1="768.6" y1="110" x2="768.6" y2="360" class="grid"/>
+<text x="768.6" y="380" text-anchor="middle" class="small">40</text>
+<line x1="940.0" y1="110" x2="940.0" y2="360" class="grid"/>
+<text x="940.0" y="380" text-anchor="middle" class="small">50</text>
+<line x1="100" y1="110" x2="100" y2="360" class="axis"/>
+<line x1="100" y1="360" x2="940" y2="360" class="axis"/>
+<polyline points="100.0,286.6 117.1,293.4 134.3,298.4 151.4,302.9 168.6,306.8 185.7,310.2 202.9,313.3 220.0,315.8 237.1,318.4 254.3,320.7 271.4,322.5 288.6,324.0 305.7,325.9 322.9,327.3 340.0,328.5 357.1,329.0 374.3,330.2 391.4,331.2 408.6,332.5 425.7,333.3 442.9,333.7 460.0,334.8 477.1,335.2 494.3,336.6 511.4,336.7 528.6,337.1 545.7,337.8 562.9,338.1 580.0,339.0 597.1,339.1 614.3,339.6 631.4,340.2 648.6,340.9 665.7,341.1 682.9,341.0 700.0,341.4 717.1,342.0 734.3,342.4 751.4,342.6 768.6,342.5 785.7,342.9 802.9,342.9 820.0,343.3 837.1,343.7 854.3,344.4 871.4,344.1 888.6,344.4 905.7,344.5 922.9,345.1 940.0,345.0" fill="none" stroke="#2878b5" stroke-width="2.5"/>
+<polyline points="100.0,288.0 117.1,288.9 134.3,288.0 151.4,287.5 168.6,283.8 185.7,281.0 202.9,277.0 220.0,274.1 237.1,268.5 254.3,265.8 271.4,260.2 288.6,256.8 305.7,251.7 322.9,248.7 340.0,241.9 357.1,238.3 374.3,234.2 391.4,230.2 408.6,226.3 425.7,220.9 442.9,218.4 460.0,213.0 477.1,209.5 494.3,206.4 511.4,200.4 528.6,198.1 545.7,193.4 562.9,188.6 580.0,185.1 597.1,180.6 614.3,176.2 631.4,174.5 648.6,168.4 665.7,165.8 682.9,161.6 700.0,159.5 717.1,155.2 734.3,154.2 751.4,147.9 768.6,146.0 785.7,144.7 802.9,140.4 820.0,136.8 837.1,132.1 854.3,129.6 871.4,126.2 888.6,124.6 905.7,121.4 922.9,116.8 940.0,114.1" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<circle cx="117.1" cy="288.9" r="5" fill="#d1495b"/>
+<text x="129.1" y="279.9" class="small">lowest val loss: epoch 2</text>
+<line x1="100" y1="390" x2="130" y2="390" stroke="#2878b5" stroke-width="3"/><text x="138" y="395" class="small">train batch loss</text>
+<line x1="270" y1="390" x2="300" y2="390" stroke="#d1495b" stroke-width="3"/><text x="308" y="395" class="small">validation loss</text>
+<text x="100" y="430" class="label">Validation top-1 accuracy</text>
+<line x1="100" y1="670.0" x2="940" y2="670.0" class="grid"/>
+<text x="88" y="674.0" text-anchor="end" class="small">18%</text>
+<line x1="100" y1="615.0" x2="940" y2="615.0" class="grid"/>
+<text x="88" y="619.0" text-anchor="end" class="small">19%</text>
+<line x1="100" y1="560.0" x2="940" y2="560.0" class="grid"/>
+<text x="88" y="564.0" text-anchor="end" class="small">20%</text>
+<line x1="100" y1="505.0" x2="940" y2="505.0" class="grid"/>
+<text x="88" y="509.0" text-anchor="end" class="small">21%</text>
+<line x1="100" y1="450.0" x2="940" y2="450.0" class="grid"/>
+<text x="88" y="454.0" text-anchor="end" class="small">22%</text>
+<line x1="100.0" y1="450" x2="100.0" y2="670" class="grid"/>
+<text x="100.0" y="690" text-anchor="middle" class="small">1</text>
+<line x1="254.3" y1="450" x2="254.3" y2="670" class="grid"/>
+<text x="254.3" y="690" text-anchor="middle" class="small">10</text>
+<line x1="425.7" y1="450" x2="425.7" y2="670" class="grid"/>
+<text x="425.7" y="690" text-anchor="middle" class="small">20</text>
+<line x1="597.1" y1="450" x2="597.1" y2="670" class="grid"/>
+<text x="597.1" y="690" text-anchor="middle" class="small">30</text>
+<line x1="768.6" y1="450" x2="768.6" y2="670" class="grid"/>
+<text x="768.6" y="690" text-anchor="middle" class="small">40</text>
+<line x1="940.0" y1="450" x2="940.0" y2="670" class="grid"/>
+<text x="940.0" y="690" text-anchor="middle" class="small">50</text>
+<line x1="100" y1="450" x2="100" y2="670" class="axis"/>
+<line x1="100" y1="670" x2="940" y2="670" class="axis"/>
+<polyline points="100.0,649.1 117.1,534.7 134.3,509.4 151.4,503.3 168.6,512.7 185.7,503.9 202.9,526.5 220.0,527.5 237.1,559.4 254.3,567.7 271.4,573.8 288.6,580.9 305.7,586.9 322.9,583.6 340.0,579.3 357.1,587.5 374.3,583.6 391.4,600.7 408.6,589.7 425.7,575.4 442.9,593.5 460.0,605.6 477.1,599.1 494.3,587.5 511.4,602.4 528.6,610.0 545.7,604.0 562.9,607.3 580.0,615.0 597.1,605.6 614.3,608.4 631.4,620.5 648.6,613.9 665.7,614.4 682.9,601.8 700.0,618.3 717.1,632.6 734.3,609.0 751.4,617.8 768.6,611.1 785.7,629.3 802.9,611.7 820.0,622.1 837.1,616.7 854.3,614.4 871.4,609.0 888.6,620.5 905.7,624.4 922.9,622.7 940.0,621.0" fill="none" stroke="#2a9d65" stroke-width="2.5"/>
+<circle cx="151.4" cy="503.3" r="5" fill="#2a9d65"/>
+<text x="163.4" y="493.3" class="small">peak: epoch 4 (21.03%)</text>
+<text x="520" y="710" text-anchor="middle" class="small">Epoch</text>
+<text x="100" y="744" class="subtitle">Validation loss starts rising after epoch 2; top-1 peaks at epoch 4. Training loss is the epoch-average of minibatch losses.</text>
+</svg>

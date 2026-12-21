@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="740" viewBox="0 0 1000 740">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#202124}.axis{stroke:#444}.grid{stroke:#d9dce1}.small{font-size:13px}.label{font-size:15px}.title{font-size:23px;font-weight:600}.sub{font-size:14px;fill:#555}</style>
+<text x="500" y="34" text-anchor="middle" class="title">1M-position training validation curve</text>
+<text x="500" y="58" text-anchor="middle" class="sub">Train: 1,000,000 positions ? Validation: Dec 2014, 43,878 positions ? early stopping patience 3</text>
+<text x="110" y="88" class="label">Cross-entropy loss</text>
+<line x1="110" y1="330.0" x2="940" y2="330.0" class="grid"/>
+<text x="98" y="334.0" text-anchor="end" class="small">2.1</text>
+<line x1="110" y1="298.6" x2="940" y2="298.6" class="grid"/>
+<text x="98" y="302.6" text-anchor="end" class="small">2.2</text>
+<line x1="110" y1="267.1" x2="940" y2="267.1" class="grid"/>
+<text x="98" y="271.1" text-anchor="end" class="small">2.3</text>
+<line x1="110" y1="235.7" x2="940" y2="235.7" class="grid"/>
+<text x="98" y="239.7" text-anchor="end" class="small">2.4</text>
+<line x1="110" y1="204.3" x2="940" y2="204.3" class="grid"/>
+<text x="98" y="208.3" text-anchor="end" class="small">2.5</text>
+<line x1="110" y1="172.9" x2="940" y2="172.9" class="grid"/>
+<text x="98" y="176.9" text-anchor="end" class="small">2.6</text>
+<line x1="110" y1="141.4" x2="940" y2="141.4" class="grid"/>
+<text x="98" y="145.4" text-anchor="end" class="small">2.7</text>
+<line x1="110" y1="110.0" x2="940" y2="110.0" class="grid"/>
+<text x="98" y="114.0" text-anchor="end" class="small">2.8</text>
+<line x1="110.0" y1="110" x2="110.0" y2="330" class="grid"/>
+<text x="110.0" y="350" text-anchor="middle" class="small">1</text>
+<line x1="317.5" y1="110" x2="317.5" y2="330" class="grid"/>
+<text x="317.5" y="350" text-anchor="middle" class="small">5</text>
+<line x1="576.9" y1="110" x2="576.9" y2="330" class="grid"/>
+<text x="576.9" y="350" text-anchor="middle" class="small">10</text>
+<line x1="836.2" y1="110" x2="836.2" y2="330" class="grid"/>
+<text x="836.2" y="350" text-anchor="middle" class="small">15</text>
+<line x1="940.0" y1="110" x2="940.0" y2="330" class="grid"/>
+<text x="940.0" y="350" text-anchor="middle" class="small">17</text>
+<line x1="110" y1="110" x2="110" y2="330" class="axis"/>
+<line x1="110" y1="330" x2="940" y2="330" class="axis"/>
+<polyline points="110.0,148.1 161.9,212.2 213.8,237.0 265.6,253.2 317.5,264.6 369.4,273.1 421.2,279.4 473.1,284.6 525.0,289.6 576.9,293.8 628.8,297.4 680.6,301.2 732.5,303.6 784.4,305.6 836.2,308.2 888.1,309.9 940.0,312.1" fill="none" stroke="#2878b5" stroke-width="2.5"/>
+<polyline points="110.0,177.4 161.9,196.8 213.8,207.8 265.6,211.0 317.5,211.7 369.4,213.2 421.2,211.5 473.1,217.9 525.0,215.3 576.9,218.0 628.8,219.2 680.6,221.9 732.5,220.9 784.4,221.2 836.2,219.4 888.1,218.8 940.0,218.3" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<circle cx="680.6" cy="221.9" r="5" fill="#d1495b"/>
+<text x="690.6" y="212.9" class="small">min val loss: epoch 12</text>
+<line x1="110" y1="365" x2="140" y2="365" stroke="#2878b5" stroke-width="3"/><text x="148" y="370" class="small">training batch-average loss</text>
+<line x1="350" y1="365" x2="380" y2="365" stroke="#d1495b" stroke-width="3"/><text x="388" y="370" class="small">validation loss</text>
+<text x="525" y="394" text-anchor="middle" class="small">Epoch</text>
+<text x="110" y="415" class="label">Validation top-1 accuracy</text>
+<line x1="110" y1="631.7" x2="940" y2="631.7" class="grid"/>
+<text x="98" y="635.7" text-anchor="end" class="small">26%</text>
+<line x1="110" y1="595.0" x2="940" y2="595.0" class="grid"/>
+<text x="98" y="599.0" text-anchor="end" class="small">27%</text>
+<line x1="110" y1="558.3" x2="940" y2="558.3" class="grid"/>
+<text x="98" y="562.3" text-anchor="end" class="small">28%</text>
+<line x1="110" y1="521.7" x2="940" y2="521.7" class="grid"/>
+<text x="98" y="525.7" text-anchor="end" class="small">29%</text>
+<line x1="110" y1="485.0" x2="940" y2="485.0" class="grid"/>
+<text x="98" y="489.0" text-anchor="end" class="small">30%</text>
+<line x1="110" y1="448.3" x2="940" y2="448.3" class="grid"/>
+<text x="98" y="452.3" text-anchor="end" class="small">31%</text>
+<line x1="110.0" y1="430" x2="110.0" y2="650" class="grid"/>
+<text x="110.0" y="670" text-anchor="middle" class="small">1</text>
+<line x1="317.5" y1="430" x2="317.5" y2="650" class="grid"/>
+<text x="317.5" y="670" text-anchor="middle" class="small">5</text>
+<line x1="576.9" y1="430" x2="576.9" y2="650" class="grid"/>
+<text x="576.9" y="670" text-anchor="middle" class="small">10</text>
+<line x1="836.2" y1="430" x2="836.2" y2="650" class="grid"/>
+<text x="836.2" y="670" text-anchor="middle" class="small">15</text>
+<line x1="940.0" y1="430" x2="940.0" y2="650" class="grid"/>
+<text x="940.0" y="670" text-anchor="middle" class="small">17</text>
+<line x1="110" y1="430" x2="110" y2="650" class="axis"/>
+<line x1="110" y1="650" x2="940" y2="650" class="axis"/>
+<polyline points="110.0,625.0 161.9,567.3 213.8,549.6 265.6,529.3 317.5,522.1 369.4,510.3 421.2,513.2 473.1,506.1 525.0,516.3 576.9,498.5 628.8,499.7 680.6,475.5 732.5,489.2 784.4,469.1 836.2,491.4 888.1,482.4 940.0,485.3" fill="none" stroke="#2a9d65" stroke-width="2.5"/>
+<circle cx="784.4" cy="469.1" r="5" fill="#2a9d65"/>
+<text x="794.4" y="459.1" class="small">best: epoch 14 (30.43%)</text>
+<text x="525" y="690" text-anchor="middle" class="small">Epoch</text>
+</svg>
